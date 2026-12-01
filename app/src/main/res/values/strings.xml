@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SakuKu</string>
+    <string name="app_subtitle">Catatan Keuangan</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_history">Riwayat</string>
+    <string name="tab_summary">Ringkasan</string>
+    <string name="fab_add_expense">Catat</string>
+</resources>

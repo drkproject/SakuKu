@@ -1,0 +1,6 @@
+{
+  "name": "SakuKu",
+  "description": "Aplikasi catatan keuangan SakuKu dengan penyimpanan lokal perangkat (offline-first) dan sinkronisasi cloud cepat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
